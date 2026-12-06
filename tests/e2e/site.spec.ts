@@ -16,7 +16,7 @@ test.describe("GearsMap public site", () => {
     await expect(page.locator("html")).toHaveAttribute("lang", "en")
     await expect(page).toHaveTitle(/GearsMap/)
     await expect(page.locator("h1")).toContainText("You know what you need to improve")
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://gearsmap.com/en")
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://www.gearsmap.com/en")
   })
 
   test("keeps the core project narrative translated in every locale", async ({ page }) => {
@@ -167,7 +167,7 @@ test.describe("GearsMap public site", () => {
     await expect(page.locator("h1")).toContainText("información climática")
     await expect(page.locator('script[type="application/ld+json"]').first()).toBeAttached()
     await expect(page.getByRole("link", { name: /monitoreo, reporte y verificación/i }).first()).toBeVisible()
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://gearsmap.com/es/sistemas-climaticos")
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://www.gearsmap.com/es/sistemas-climaticos")
 
     await page.goto("/en/sistemas-climaticos/mrv")
     await expect(page.locator("html")).toHaveAttribute("lang", "en")
@@ -181,7 +181,7 @@ test.describe("GearsMap public site", () => {
     expect(llms.headers()["content-type"]).toContain("text/plain")
     const llmsText = await llms.text()
     expect(llmsText).toContain("# GearsMap")
-    expect(llmsText).toContain("https://gearsmap.com/es/sistemas-climaticos/mrv")
+    expect(llmsText).toContain("https://www.gearsmap.com/es/sistemas-climaticos/mrv")
     expect(llmsText).not.toContain("172.17.")
     expect(full.ok()).toBeTruthy()
     expect(await sitemap.text()).toContain("/es/sistemas-climaticos/monitoreo-y-evaluacion")

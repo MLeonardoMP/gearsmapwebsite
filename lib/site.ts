@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/translations"
 
-export const siteUrl = "https://gearsmap.com"
+export const siteUrl = "https://www.gearsmap.com"
 export const siteName = "GearsMap"
 export const organizationName = "GearsMap S.A.S."
 export const contactEmail = "gearsmap@gearsmap.com"

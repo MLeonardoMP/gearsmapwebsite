@@ -28,13 +28,13 @@ export const translations = {
       projects: "Proyectos",
     },
     seo: {
-      title: "Software a la medida, claro y rápido",
-      description: "Software a la medida, claro y rápido, hecho con expertos temáticos que entienden cómo trabaja tu equipo. Probado en sistemas MRV y M&E con KfW y MinMinas.",
+      title: "Software a la medida y sistemas MRV en Colombia",
+      description: "Software a la medida, claro y rápido, hecho con expertos que entienden cómo trabaja tu equipo. Probado en sistemas MRV y M&E en Colombia con KfW y MinMinas.",
       keywords: ["GearsMap", "desarrollo de software a la medida", "ingeniería de software", "UI/UX", "visualización de datos", "tableros", "inteligencia artificial", "bases de datos", "geovisores", "MRV", "monitoreo y evaluación", "Colombia"],
     },
     hero: {
       title: "GearsMap",
-      kicker: "Software a la medida",
+      kicker: "Software a la medida y sistemas MRV",
       headline: "Tienes claro lo que necesitas mejorar. Hagamos el software para lograrlo.",
       lede: "En GearsMap entendemos cómo trabaja tu equipo y creamos herramientas claras, rápidas y fáciles de usar.",
       cta_primary: "Conversemos sobre tu proyecto",
@@ -225,13 +225,13 @@ export const translations = {
       projects: "Projects",
     },
     seo: {
-      title: "Custom software, clear and fast",
+      title: "Custom software and MRV systems in Colombia",
       description: "Custom software, clear and fast, built with subject-matter experts who understand how your team works. Proven in MRV and M&E systems with KfW and MinMinas.",
       keywords: ["GearsMap", "custom software development", "software engineering", "UI/UX", "data visualization", "dashboards", "artificial intelligence", "databases", "web GIS viewers", "MRV", "monitoring and evaluation", "Colombia"],
     },
     hero: {
       title: "GearsMap",
-      kicker: "Custom software",
+      kicker: "Custom software and MRV systems",
       headline: "You know what you need to improve. Let's build the software to get there.",
       lede: "At GearsMap we understand how your team works and build tools that are clear, fast and easy to use.",
       cta_primary: "Talk about your project",
@@ -422,13 +422,13 @@ export const translations = {
       projects: "Projets",
     },
     seo: {
-      title: "Logiciels sur mesure, clairs et rapides",
+      title: "Logiciels sur mesure et systèmes MRV en Colombie",
       description: "Logiciels sur mesure, clairs et rapides, conçus avec des experts métier qui comprennent le fonctionnement de votre équipe. Éprouvés en MRV et S&E avec la KfW.",
       keywords: ["GearsMap", "développement de logiciels sur mesure", "ingénierie logicielle", "UI/UX", "visualisation de données", "tableaux de bord", "intelligence artificielle", "bases de données", "visualiseurs cartographiques web", "MRV", "suivi et évaluation", "Colombie"],
     },
     hero: {
       title: "GearsMap",
-      kicker: "Logiciels sur mesure",
+      kicker: "Logiciels sur mesure et systèmes MRV",
       headline: "Vous savez ce que vous voulez améliorer. Construisons le logiciel pour y arriver.",
       lede: "Chez GearsMap, nous comprenons le fonctionnement de votre équipe et créons des outils clairs, rapides et faciles à utiliser.",
       cta_primary: "Parlons de votre projet",

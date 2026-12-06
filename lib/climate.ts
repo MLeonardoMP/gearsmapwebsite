@@ -143,15 +143,23 @@ const climateContent: Record<Locale, ClimateCopy> = {
       ],
     },
     mrv: {
-      seoTitle: "Sistema MRV de emisiones GEI minero-energéticas",
-      description: "Sistema MRV del sector minero-energético: inventario de GEI, indicadores del PIGCCme 2050 y tableros. Implementado con MinEnergía y apoyo de KfW.",
-      keywords: ["MRV", "monitoreo reporte y verificación", "inventario de GEI", "gases de efecto invernadero", "INGEI", "emisiones fugitivas", "PIGCCme 2050", "IPCC 2006", "transparencia climática", "sector minero-energético", "descarbonización", "GearsMap"],
+      seoTitle: "Sistema MRV en Colombia: monitoreo, reporte y verificación",
+      description: "Qué es un sistema MRV en Colombia y cómo lo implementamos en el sector minero-energético: inventario de GEI, indicadores PIGCCme 2050 y tableros con MinEnergía.",
+      keywords: ["MRV", "MRV Colombia", "sistema MRV", "sistema MRV Colombia", "Resolución 1447 de 2018", "monitoreo reporte y verificación", "inventario de GEI", "gases de efecto invernadero", "INGEI", "emisiones fugitivas", "PIGCCme 2050", "IPCC 2006", "transparencia climática", "sector minero-energético", "descarbonización", "GearsMap"],
       eyebrow: "MRV · Mitigación",
-      title: "MRV: monitoreo, reporte y verificación de emisiones del sector minero-energético",
+      title: "Sistema MRV en Colombia: monitoreo, reporte y verificación de emisiones del sector minero-energético",
       lede: "El módulo MRV ordena el inventario sectorial de gases de efecto invernadero y el seguimiento de indicadores de mitigación, para que un equipo técnico pueda revisar la serie, la fórmula y el territorio sin reconstruir el cálculo desde cero.",
       definitionLabel: "Definición",
-      definition: "MRV significa monitoreo, reporte y verificación. En el sector minero-energético sirve para seguir emisiones e indicadores de mitigación con una pista clara de datos, factores y resultados.",
+      definition: "MRV significa monitoreo, reporte y verificación. En Colombia es el marco con el que el país mide sus emisiones de gases de efecto invernadero y el avance de sus metas climáticas. En el sector minero-energético sirve para seguir emisiones e indicadores de mitigación con una pista clara de datos, factores y resultados.",
       sections: [
+        {
+          id: "mrv-colombia",
+          heading: "El sistema MRV en Colombia",
+          paragraphs: [
+            "Colombia reglamentó su sistema MRV de mitigación con la Resolución 1447 de 2018 del Ministerio de Ambiente, modificada por la Resolución 831 de 2020. Ese marco define cómo se miden las emisiones y reducciones de gases de efecto invernadero, cómo se reportan y cómo se verifican, y se articula con el Sistema Nacional de Cambio Climático (SISCLIMA) y los compromisos de transparencia del Acuerdo de París.",
+            "En la práctica el país trabaja con tres frentes: el MRV de mitigación, el monitoreo y evaluación de la adaptación y el MRV del financiamiento climático. Minambiente publicó además un protocolo maestro del sistema MRV y una hoja de ruta a 2030 para consolidarlo. Cada sector, como el minero-energético, necesita su propio sistema de información para alimentar ese marco con datos trazables.",
+          ],
+        },
         {
           id: "organiza",
           heading: "Qué organiza",
@@ -193,6 +201,10 @@ const climateContent: Record<Locale, ClimateCopy> = {
         {
           question: "¿Qué significa MRV?",
           answer: "Monitoreo, reporte y verificación. Es la práctica de medir emisiones o indicadores, reportarlos con método y dejar una verificación posible. En este trabajo se aplica al sector minero-energético de Colombia.",
+        },
+        {
+          question: "¿Qué norma regula el MRV en Colombia?",
+          answer: "La Resolución 1447 de 2018 del Ministerio de Ambiente, modificada por la Resolución 831 de 2020, reglamenta el sistema de monitoreo, reporte y verificación de las acciones de mitigación a nivel nacional.",
         },
         {
           question: "¿El MRV de GearsMap es el inventario nacional de GEI?",
@@ -381,11 +393,11 @@ const climateContent: Record<Locale, ClimateCopy> = {
       ],
     },
     mrv: {
-      seoTitle: "GHG emissions MRV system for mining & energy",
+      seoTitle: "MRV system in Colombia: GHG emissions for mining & energy",
       description: "Mining and energy MRV: GHG inventory, PIGCCme 2050 indicators, traceability, and dashboards, with Colombia's Ministry of Mines and Energy and KfW support.",
       keywords: ["MRV", "monitoring reporting and verification", "GHG inventory", "greenhouse gas emissions", "fugitive emissions", "PIGCCme 2050", "IPCC 2006", "climate transparency", "mining and energy", "decarbonization", "GearsMap", "Colombia"],
       eyebrow: "MRV · Mitigation",
-      title: "MRV: monitoring, reporting and verification of mining and energy emissions",
+      title: "MRV in Colombia: monitoring, reporting and verification of mining and energy emissions",
       lede: "The MRV module organizes the sectoral greenhouse-gas inventory and mitigation-indicator tracking, so a technical team can review the series, the formula, and the territory without rebuilding the calculation from scratch.",
       definitionLabel: "Definition",
       definition: "MRV means monitoring, reporting and verification. In the mining and energy sector it is how emissions and mitigation indicators are followed with a clear trail of data, factors, and results.",
@@ -619,11 +631,11 @@ const climateContent: Record<Locale, ClimateCopy> = {
       ],
     },
     mrv: {
-      seoTitle: "Système MRV des émissions de GES mines-énergie",
+      seoTitle: "Système MRV en Colombie : émissions de GES mines-énergie",
       description: "MRV du secteur minier et énergétique : inventaire de GES, indicateurs du PIGCCme 2050 et tableaux de bord, avec le Ministère et le soutien de la KfW.",
       keywords: ["MRV", "suivi notification et vérification", "inventaire GES", "gaz à effet de serre", "émissions fugitives", "PIGCCme 2050", "GIEC 2006", "transparence climatique", "secteur minier et énergétique", "GearsMap"],
       eyebrow: "MRV · Atténuation",
-      title: "MRV : suivi, notification et vérification des émissions du secteur minier et énergétique",
+      title: "MRV en Colombie : suivi, notification et vérification des émissions du secteur minier et énergétique",
       lede: "Le module MRV ordonne l'inventaire sectoriel de gaz à effet de serre et le suivi des indicateurs d'atténuation, pour qu'une équipe technique puisse revoir la série, la formule et le territoire sans reconstruire le calcul.",
       definitionLabel: "Définition",
       definition: "MRV signifie suivi, notification et vérification. Dans le secteur minier et énergétique, c'est la façon de suivre les émissions et les indicateurs d'atténuation avec une piste claire de données, de facteurs et de résultats.",

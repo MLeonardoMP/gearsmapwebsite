@@ -79,7 +79,7 @@ test.describe("SEO contract", () => {
     const ids = offers.map((offer) => offer.itemOffered["@id"])
     expect(ids).toHaveLength(6)
     expect(new Set(ids).size).toBe(ids.length)
-    expect(ids).toContain("https://gearsmap.com/es/servicios/geovisores#service")
+    expect(ids).toContain("https://www.gearsmap.com/es/servicios/geovisores#service")
 
     expect(nodes.filter((node) => hasType(node, "Person"))).toHaveLength(4)
   })
@@ -96,8 +96,8 @@ test.describe("SEO contract", () => {
 
   test("lists the new routes and images in the sitemap", async ({ request }) => {
     const sitemap = await (await request.get("/sitemap.xml")).text()
-    expect(sitemap).toContain("https://gearsmap.com/fr/servicios/geovisores")
-    expect(sitemap).toContain("https://gearsmap.com/es/proyectos<")
+    expect(sitemap).toContain("https://www.gearsmap.com/fr/servicios/geovisores")
+    expect(sitemap).toContain("https://www.gearsmap.com/es/proyectos<")
     expect(sitemap).toMatch(/<image:loc>[^<]*acggp_visor[^<]*<\/image:loc>/)
   })
 

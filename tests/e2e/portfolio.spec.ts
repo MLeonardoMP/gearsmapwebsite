@@ -12,7 +12,7 @@ test.describe("Portfolio and case studies", () => {
 
     expect(response?.status()).toBe(200)
     await expect(page.locator("h1")).toHaveText("Proyectos")
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://gearsmap.com/es/proyectos")
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://www.gearsmap.com/es/proyectos")
     expect(await jsonLd(page)).toContain('"CollectionPage"')
   })
 
