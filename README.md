@@ -110,6 +110,17 @@ The contact form needs a database and/or email provider; see the environment-var
 
 ---
 
+## CI/CD
+
+GitHub Actions runs lint, TypeScript, and Playwright checks for pull requests to
+`main`, pushes to `main`, and manual runs. CI and Vercel both use Node.js 24.
+
+In the GearsMap Vercel project, the production Deployment Check requires the
+GitHub Actions job `verify` to pass before Vercel assigns production domains.
+Configure production service variables in Vercel's project settings.
+
+---
+
 ## 📂 Project Structure
 
 ```text
