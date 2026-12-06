@@ -36,3 +36,8 @@ gearsmapwebsite/
 /*.png
 /test-results/
 /playwright-report/
+
+# Local review artifacts
+/output/
+/tmp/
+/console-log.txt
